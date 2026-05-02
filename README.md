@@ -1,7 +1,7 @@
 ## 💫 About Me:
 🔭 I'm currently working on Web & Mobile Applications <br>
 💬 Feel free to ask me about any software solutions. <br>
-📫 How to reach me: **your.email@gmail.com**
+📫 How to reach me: **uzairalikhannnn1996@gmail.com**
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/uzair-14)
